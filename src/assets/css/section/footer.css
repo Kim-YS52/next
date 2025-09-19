@@ -1,0 +1,39 @@
+#footer {
+    width: 100%;
+    padding: 100px 0;
+    background-color: #333;
+}
+#footer .inner {
+    width: 1280px;
+    height: inherit;
+    margin: 0 auto;
+}
+#footer .footer .upper {
+    display: flex;
+    justify-content: space-between;
+}
+#footer .footer .upper h2 {
+    color: #777;
+    font-size: 24px;
+}
+#footer .footer .upper ul {
+    display: flex;
+}
+#footer .footer .upper ul li {
+    margin-left: 20px;
+}
+#footer .footer .upper ul li:first-child {
+    margin-left: 0;
+}
+#footer .footer .lower {
+    margin-top: 20px;
+}
+#footer .footer .lower address {
+    color: #888;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+#footer .footer .lower p {
+    font-size: 12px;
+    color: #888;
+}

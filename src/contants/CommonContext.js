@@ -1,0 +1,41 @@
+export const headerNav = [
+    {
+        title:"DEPARTMENT",
+        url:"/department"
+    },
+    {
+        title:"GALLERY",
+        url:"/gallery"
+    },
+    {
+        title:"YOUTUBE",
+        url:"./youtube"
+    },
+    {
+        title:"COMMUNITY",
+        url:"./community"
+    },
+    {
+        title:"LOCATION",
+        url:"./location"
+    }
+]
+
+export const footerNav = [
+    {
+        title:"Policy",
+        url:"/"
+    },
+    {
+        title:"Terms",
+        url:"/"
+    },
+    {
+        title:"Family",
+        url:"/"
+    },
+    {
+        title:"Sitemap",
+        url:"/"
+    }
+]

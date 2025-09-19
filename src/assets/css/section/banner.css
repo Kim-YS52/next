@@ -1,0 +1,31 @@
+#banner {
+    width: 100%;
+    height: calc(100vh - 120px);
+    background-image: url(../../images/main.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#banner .inner {
+    width: 1280px;
+    height: inherit;
+    margin: 0 auto;
+}
+#banner .banner {
+    position: relative;
+    height: 100%;
+}
+#banner .banner .text_wrap {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+#banner .banner .text_wrap h2 {
+    font-size: 120px;
+    color: #fff;
+    margin-bottom: 20px;
+}
+#banner .banner .text_wrap p {
+    color: #fff;
+    padding-bottom: 60px;
+}

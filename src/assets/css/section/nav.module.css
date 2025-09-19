@@ -1,0 +1,14 @@
+/* css/section/nav.module.css */
+.navlink {
+    display: block;
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+    padding: 20px 40px;
+}
+.navlink:last-child {
+    padding-right: 0;
+}
+.navlink:hover {
+    color: #607d8b;
+}

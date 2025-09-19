@@ -1,0 +1,43 @@
+#news {
+    padding: 200px 0;
+}
+#news .inner {
+    width: 1280px;
+    height: inherit;
+    margin: 0 auto;
+}
+#news .news h2 {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+}
+#news .news .box {
+    display: flex;
+    justify-content: space-between;
+}
+#news .news .box .news_item {
+    width: 300px;
+}
+#news .news .box .pic {
+    width: 100%;
+    height: 120px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+#news .news .box .pic img {
+    object-fit: cover;
+}
+#news .news .box .title {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #555;
+}
+#news .news .box .title:hover {
+    text-decoration: underline;
+}
+#news .news .box .desc {
+    font-size: 14px;
+    color: #777;
+}
